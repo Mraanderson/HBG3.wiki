@@ -26,7 +26,7 @@ MS-Windows users will need to install the Universal CP210x Serial Port drivers (
 You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
   * [[Install Arduino on Raspberry Pi - WIP]]
   * [[Windows flash file directly]]
-[[https://rtr.ca/hbg3/history.html|Version history]]
+[Version History](https://rtr.ca/hbg3/history.html)
 
 ## Firmware updates
   * [Version history](https://rtr.ca/hbg3/history.html)
