@@ -2,23 +2,27 @@
 https://rtr.ca/hbg3/ 
 wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site)
 ## Hardware list
-  * ESP32 Dev board [[https://m.aliexpress.com/item/1005001648850998.html|£4.50 AliExpress]]
-  * 90 degree RJ12 [[https://www.aliexpress.com/p/order/detail.html?orderId=8175379159411531|10 for £2.50]]
-  * 5v Buck [[https://www.aliexpress.com/p/order/detail.html?orderId=8175379159471531|£2.92 AliExpress]]
-  * 2 position switch [[https://m.aliexpress.com/item/1005003938407295.html|20 £2.41]]
-  * Nunchuck port - [[https://www.aliexpress.com/p/order/detail.html?orderId=8175379159491531| £2.51 AliExpress]]
-  * OLED Display - [[https://www.ti.com/content/dam/videos/external-videos/8/3816841626001/6235789966001.mp4/subassets/basics-of-i2c-the-i2c-protocol-presentation.pdf|I2C info]] [[https://www.aliexpress.com/p/order/detail.html?spm=a2g0n.order_list.order_list_main.11.21ef1802WWzXsc&orderId=8175379159431531|£2.61 on AliExpress]]
+  * ESP32 Dev board - [AliExpress](https://m.aliexpress.com/item/1005001648850998.html) £4.50ish
+  * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159411531) 10 for £2.50
+  * 5v Buck [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159471531) £2.92
+  * 2 position switch - [AliExpress](https://m.aliexpress.com/item/1005003938407295.html) 20 £2.41
+  * Nunchuck port - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159491531) £2.51
+  * OLED Display - [AliExpress](https://www.aliexpress.com/p/order/detail.html?spm=a2g0n.order_list.order_list_main.11.21ef1802WWzXsc&orderId=8175379159431531) £2.61
   * Decent USB micro cable
-  * GPIO pins [[https://www.aliexpress.com/p/order/detail.html?orderId=8175379159451531|£2.88 AliExpress]]
-  * [[HBG3 RJ12 cable|RJ12 6P6C cable - reversed, not straight through]]
+  * GPIO pins - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159451531) £2.88
+  * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
   * [[HBG3 OLED switch|Momentary switch for OLED page switching?]]
+
+  * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £14.21
+
 https://rtr.ca/hbg3/parts.html
-  * GPS module (Beitian BE-180) optional as some phone apps can provide location info [[https://m.aliexpress.com/item/1005004405692761.html|£14.21 AliExpress]]
 ## Software for initial ESP32 flash
   * Download prebuilt Arduino zip (recommended)
     * [[http://feral.rtr.ca/HBG3_Arduino_Linux64.tgz|HBG3_Arduino_Linux64.tgz - Linux 64]]
     * [[http://feral.rtr.ca/HBG3_Arduino.zip|HBG3_Arduino.zip - Windows]]
-MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [[https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads|from here]], or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents, then right-click on the extracted silabser.inf file, and click INSTALL. You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
+MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [[https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads|from here]], or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents, then right-click on the extracted silabser.inf file, and click INSTALL.
+
+You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
   * [[Install Arduino on Raspberry Pi]]
   * [[Windows flash file directly]]
 [[https://rtr.ca/hbg3/history.html|Version history]]
