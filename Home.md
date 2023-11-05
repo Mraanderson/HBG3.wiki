@@ -11,7 +11,7 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
   * Decent USB micro cable
   * GPIO pins - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159451531) £2.88
   * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
-  * [[HBG3 OLED switch|Momentary switch for OLED page switching?]]
+  * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
   * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £14.21
 
