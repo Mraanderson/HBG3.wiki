@@ -1,4 +1,4 @@
-# HBG3 BY MLord
+# HBG3 created by Mark Lord
 https://rtr.ca/hbg3/ 
 wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site)
 ## Hardware list
