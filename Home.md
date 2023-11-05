@@ -91,7 +91,7 @@ There are two LEDs on the HBG3
   * [[HBG3 Relay Mode]] - Wifi Relay for Nexstar+ or StarSense handset
   * [[HBG3 Mount Reversed]] for switching sides
   * [[Celestron Focus Motor in standalone mode]]
-  * [[HBG3 Starsense Align Autoguide]]
+  * [[Starsense Align Autoguide]]
   * CFM **NOT SUPPORTED**
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
 GPIO holes to be defined
