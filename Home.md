@@ -9,7 +9,7 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
   * Nunchuck port - [AliExpress](https://www.aliexpress.com/item/1005003282079264.html) £2.51
   * OLED Display - [AliExpress](https://www.aliexpress.com/item/1005006014702348.html1) £2.61
   * Decent USB micro cable
-  * GPIO pins - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159451531) £2.88
+  * GPIO pins - [AliExpress](https://www.aliexpress.com/item/4000909983791.html) £2.88
   * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
   * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
