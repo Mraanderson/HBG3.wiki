@@ -7,7 +7,7 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
   * 5v Buck [AliExpress](https://www.aliexpress.com/item/33017156248.html) £2.92
   * 2 position switch - [AliExpress](https://m.aliexpress.com/item/1005003938407295.html) 20 £2.41
   * Nunchuck port - [AliExpress](https://www.aliexpress.com/item/1005003282079264.html) £2.51
-  * OLED Display - [AliExpress](https://www.aliexpress.com/p/order/detail.html?spm=a2g0n.order_list.order_list_main.11.21ef1802WWzXsc&orderId=8175379159431531) £2.61
+  * OLED Display - [AliExpress](https://www.aliexpress.com/item/1005006014702348.html1) £2.61
   * Decent USB micro cable
   * GPIO pins - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159451531) £2.88
   * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
