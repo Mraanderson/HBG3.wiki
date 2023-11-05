@@ -87,7 +87,7 @@ There are two LEDs on the HBG3
       * enables toggling through the sequence of screens
       * changing some settings, updating firmware
       * even turning off the display.  
-  * [[hbg3 dew heater control|Smart 2X DewHeater controller]]
+  * [[Smart 2X DewHeater controller|Dew heater control]]
   * [[HBG3 Relay Mode]] - Wifi Relay for Nexstar+ or StarSense handset
   * [[HBG3 Mount Reversed]] for switching sides
   * [[hbg3 focus motor|Celestron Focus Motor in standalone mode]]
