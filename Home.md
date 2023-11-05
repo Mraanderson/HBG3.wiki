@@ -18,17 +18,18 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
 https://rtr.ca/hbg3/parts.html
 ## Software for initial ESP32 flash
   * Download prebuilt Arduino zip (recommended)
-    * [[http://feral.rtr.ca/HBG3_Arduino_Linux64.tgz|HBG3_Arduino_Linux64.tgz - Linux 64]]
-    * [[http://feral.rtr.ca/HBG3_Arduino.zip|HBG3_Arduino.zip - Windows]]
-MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [[https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads|from here]], or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents, then right-click on the extracted silabser.inf file, and click INSTALL.
+    * [HBG3_Arduino_Linux64.tgz - Linux 64](http://feral.rtr.ca/HBG3_Arduino_Linux64.tgz)
+    * [HBG3_Arduino.zip - Windows](http://feral.rtr.ca/HBG3_Arduino.zip)
+
+MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [From here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads), or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents, then right-click on the extracted silabser.inf file, and click INSTALL.
 
 You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
-  * [[Install Arduino on Raspberry Pi]]
+  * [[Install Arduino on Raspberry Pi - WIP]]
   * [[Windows flash file directly]]
 [[https://rtr.ca/hbg3/history.html|Version history]]
 
 ## Firmware updates
-  * [[https://rtr.ca/hbg3/history.html|Version history]]
+  * [Version history](https://rtr.ca/hbg3/history.html)
   * Bin file - Windows direct flash
   * [[hbg3.txt - Arduino sketch file]]
   * [[HBG3 OTA Update]]
@@ -69,7 +70,7 @@ There are two LEDs on the HBG3
   * [[hbg_wlan_mode_red_switch|WiFi on home network]] or phone hotspot
     * 802.11n 2.4GHz WiFi, compatible with any software that understands "Celestron WiFi" as a connection method, including CPWI, SkyPortal, and SkySafari+ or SkySafari-Pro. Functionality is a superset of that provided by Celestron's own third-generation SkyPortal/SkyQLink WiFi adapters, and a mechanical switch is used to select between what Celestron calls "Direct Connect" (server), and "Access Point" (client) modes of operation
   * [[HBG3 Bluetooth|Bluetooth]]
-    * Bluetooth Classic, which connects with SkyPortal/SkySafari on an Android device, through the assistance of a 3rd-party Android app to bridge the connection from Bluetooth to TCP/IP. This then appears to the apps as "Celestron WiFi" in "Access Point" mode. [[https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/?view=findpost&p=12429076|Click here]] for detailed information on using Android Bluetooth. Bluetooth tends to be more reliable than WiFi, because of lower bandwidth and better tolerance of device power-saving mechanisms. CPWI can connect also to Bluetooth as a "Serial" or "USB" connection. [[https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/page-2#entry11125062|More Bluetooth info here]]
+    * Bluetooth Classic, which connects with SkyPortal/SkySafari on an Android device, through the assistance of a 3rd-party Android app to bridge the connection from Bluetooth to TCP/IP. This then appears to the apps as "Celestron WiFi" in "Access Point" mode. [Click here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/?view=findpost&p=12429076) for detailed information on using Android Bluetooth. Bluetooth tends to be more reliable than WiFi, because of lower bandwidth and better tolerance of device power-saving mechanisms. CPWI can connect also to Bluetooth as a "Serial" or "USB" connection. [More Bluetooth info here](https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/page-2#entry11125062)
   * Direct USB
     * Direct wired USB, aka. "Mount-USB" (or "MUSB"), giving CPWI and other software a solid connection to the mount without the interference issues that can arise with 2.4GHz wireless connections. A mechanical switch is used to select this mode of operation prior to power-on of the HBG3. The computer's operating system must have device drivers installed for the Silicon Labs CP210x USB-Serial adapters
  
