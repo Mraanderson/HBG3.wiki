@@ -1,4 +1,4 @@
-Dumped from [[https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-28#entry12939791|here]]
+Dumped from [Here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-28#entry12939791)
 
 HBG3 running v8.1 or higher. Less than this will need to update to v8.1/v8.2 the old way before being able to use the new mechanism.
 
