@@ -47,7 +47,7 @@ Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev boa
   * Blue switch = MSUB toggle
      * Up On - The HBG3 normally turns off WiFi and/or Bluetooth when not in use (eg. Bluetooth off when using WiFi, etc.). The MUSB switch also acts as an RF-Kill switch, turning off both Bluetooth and WiFi when in the "on" position
      * Down OFF - When not in Mount-USB mode the USB port on the HBG3 is available for Telnet (or use with PC applications?)
-  * [[hbg_wlan_mode_red_switch|Red switch]] = WiFi manager
+  * [[Wireless access point mode using the Red switch|Red switch]] = WiFi manager
       * Up for 'Access Point mode' that is actually **Client Mode** to connect to a network
       * Down for 'Direct WiFi mode' where it broadcasts its own SSID, as an **Access Point**
    * [[HBG3 OLED switch|OLED screen cycle button]]
