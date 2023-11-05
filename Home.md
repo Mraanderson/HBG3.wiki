@@ -96,7 +96,7 @@ There are two LEDs on the HBG3
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
 GPIO holes to be defined
   * 2x I2C channel for heaters
-  * Tx, Rx, Busy,5v, [[HBG3 focuser|Gnd and RAW]] [[HBG3 Additional RJ12 port]]
+  * Tx, Rx, Busy, 5v, Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
   * A, B, C, D ? (Ask Mark)
 
 ## Telnet and Serial console
