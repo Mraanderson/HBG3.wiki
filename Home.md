@@ -47,7 +47,7 @@ Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev boa
   * Blue switch = MSUB toggle
      * Up On - The HBG3 normally turns off WiFi and/or Bluetooth when not in use (eg. Bluetooth off when using WiFi, etc.). The MUSB switch also acts as an RF-Kill switch, turning off both Bluetooth and WiFi when in the "on" position
      * Down OFF - When not in Mount-USB mode the USB port on the HBG3 is available for Telnet (or use with PC applications?)
-  * [[Wireless access point mode using the Red switch|Red switch]] = WiFi manager
+  * [[Red Switch|Wireless access point mode using the Red switch]] = WiFi manager
       * Up for 'Access Point mode' that is actually **Client Mode** to connect to a network
       * Down for 'Direct WiFi mode' where it broadcasts its own SSID, as an **Access Point**
    * [[HBG3 OLED switch|OLED screen cycle button]]
@@ -67,7 +67,7 @@ There are two LEDs on the HBG3
   * The Red LED lights up when the unit has power
   * The Blue LED flashes once briefly at power-on and then later blinks three times in succession to indicate a working connection to a Celestron mount. It also turns on longer when confirming saving of a Focus preset in standalone mode
 ## Connectivity
-  * [[hbg_wlan_mode_red_switch|WiFi on home network]] or phone hotspot
+  * [[WiFi on home network|Wireless_access_point_mode_using_the_Red_switch]] or phone hotspot
     * 802.11n 2.4GHz WiFi, compatible with any software that understands "Celestron WiFi" as a connection method, including CPWI, SkyPortal, and SkySafari+ or SkySafari-Pro. Functionality is a superset of that provided by Celestron's own third-generation SkyPortal/SkyQLink WiFi adapters, and a mechanical switch is used to select between what Celestron calls "Direct Connect" (server), and "Access Point" (client) modes of operation
   * [[HBG3 Bluetooth|Bluetooth]]
     * Bluetooth Classic, which connects with SkyPortal/SkySafari on an Android device, through the assistance of a 3rd-party Android app to bridge the connection from Bluetooth to TCP/IP. This then appears to the apps as "Celestron WiFi" in "Access Point" mode. [Click here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/?view=findpost&p=12429076) for detailed information on using Android Bluetooth. Bluetooth tends to be more reliable than WiFi, because of lower bandwidth and better tolerance of device power-saving mechanisms. CPWI can connect also to Bluetooth as a "Serial" or "USB" connection. [More Bluetooth info here](https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/page-2#entry11125062)
@@ -113,7 +113,7 @@ Commands include:
   * **set** to change them individually
   * **load defaults** (followed by "save") reverts everything to "factory defaults"
   * **save** command makes any changes permanent
-  * [[hbg_wlan_mode_red_switch|Setting the WiFi SSID for Direct connect]]
+  * [[Setting the WiFi SSID for Direct connect|Wireless access point mode using the Red switch]]
   * 'G' to toggle display of GPS NMEA sentences
   * 'n' to show detailed Nunchuck information
   * 'v' verbose tracing of AUX bus and other activity
