@@ -1,6 +1,6 @@
 # HBG3 created by Mark Lord
 https://rtr.ca/hbg3/ 
-wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site)
+wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site
 ## Hardware list
   * ESP32 Dev board - [AliExpress](https://m.aliexpress.com/item/1005001648850998.html) £4.50ish
   * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/p/order/detail.html?orderId=8175379159411531) 10 for £2.50
