@@ -5,7 +5,7 @@ From the Arduino console or other Telnet connection:
 
 ``set wlan.passkey MyWiFiPasskey``
 
-`` save``
+``save``
 
 And flip the Red switch to the up position for Access Point mode.
 
