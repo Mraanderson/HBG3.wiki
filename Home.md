@@ -83,7 +83,7 @@ There are two LEDs on the HBG3
       * Hold C for focuser control
     * Focuser only mode achieved by holding both buttons in S&F mode
   * OLED display
-    * There are dedicated mounting holes for direct attachment of a small I2C OLED display. This will show various screens of status information and an associated momentary contact button. This same button is also used to adjust the Dew Heater control settings. A 0.96" white OLED is recommended, with red filter material fastened over the display
+    * There are dedicated mounting holes for direct attachment of a small I2C OLED display. This will show various screens of status information and an associated [[HBG3 OLED switch|momentary contact button]]. This same button is also used to adjust the Dew Heater control settings. A 0.96" white OLED is recommended, with red filter material fastened over the display
       * enables toggling through the sequence of screens
       * changing some settings, updating firmware
       * even turning off the display.  
