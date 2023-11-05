@@ -15,7 +15,7 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
 
   * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £10ish
 
-AliExpress prices vary even during the order and when adding Tax and postage. You just have to pay what it costs!!
+AliExpress prices vary, even during the order or when adding Tax/postage. You just have to pay what it costs - it is cheap enough!!
 
 https://rtr.ca/hbg3/parts.html
 ## Software for initial ESP32 flash
