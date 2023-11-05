@@ -90,7 +90,7 @@ There are two LEDs on the HBG3
   * [[Smart 2X DewHeater controller|Dew heater control]]
   * [[HBG3 Relay Mode]] - Wifi Relay for Nexstar+ or StarSense handset
   * [[HBG3 Mount Reversed]] for switching sides
-  * [[hbg3 focus motor|Celestron Focus Motor in standalone mode]]
+  * [[Celestron Focus Motor in standalone mode]]
   * [[HBG3 Starsense Align Autoguide]]
   * CFM **NOT SUPPORTED**
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
