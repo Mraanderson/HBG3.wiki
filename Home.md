@@ -3,17 +3,19 @@ https://rtr.ca/hbg3/
 wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site
 ## Hardware list
   * ESP32 Dev board - [AliExpress](https://m.aliexpress.com/item/1005001648850998.html) £4.50ish
-  * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/item/4000252589302.html) 10 for £2.50
-  * 5v Buck [AliExpress](https://www.aliexpress.com/item/33017156248.html) £2.92
-  * 2 position switch - [AliExpress](https://m.aliexpress.com/item/1005003938407295.html) 20 £2.41
-  * Nunchuck port - [AliExpress](https://www.aliexpress.com/item/1005003282079264.html) £2.51
-  * OLED Display - [AliExpress](https://www.aliexpress.com/item/1005006014702348.html1) £2.61
+  * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/item/4000252589302.html) 10 for £3ish
+  * 5v Buck [AliExpress](https://www.aliexpress.com/item/33017156248.html) £3ish
+  * 2 position switch - [AliExpress](https://m.aliexpress.com/item/1005003938407295.html) 20 £2ish
+  * Nunchuck port - [AliExpress](https://www.aliexpress.com/item/1005003282079264.html) £3ish
+  * OLED Display - [AliExpress](https://www.aliexpress.com/item/1005006014702348.html1) £2ish
   * Decent USB micro cable
-  * GPIO pins - [AliExpress](https://www.aliexpress.com/item/4000909983791.html) £2.88
+  * GPIO pins - [AliExpress](https://www.aliexpress.com/item/4000909983791.html) £2ish
   * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
   * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
-  * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £14.21
+  * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £10ish
+
+AliExpress prices vary even during the order and when adding Tax and postage. You just have to pay what it costs!!
 
 https://rtr.ca/hbg3/parts.html
 ## Software for initial ESP32 flash
