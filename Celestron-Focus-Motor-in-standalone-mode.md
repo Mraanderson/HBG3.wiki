@@ -2,6 +2,10 @@
 
 **Warning**: The DC-IN jack (if fitted) should **NEVER** be used when the HBG3 is connected to any mount via the AUX cable.
 
+Options:
+1. AUX from HBG3 to mount, AUX from mount to focuser [recommended](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-27#entry12903045)
+2. AUX from HBG3 to focuser, 12v DC feed to HBG3 (jack to pads RAW and GND)
+
 The HBG3 with Nunchuck can also be directly connected to a Celestron Focus Motor in standalone mode, when used with a non-Celestron mount. In this scenario one could power the HBG3 with 5V into its USB port. Or one might instead feed 12V into the HBG3 using its GND and RAW pads and the HBG3 will then pass that 12V through the AUX cable to also power the Focus Motor, simplifying the overall wiring at the mount.
 
 Pressing and holding both Nunchuck buttons simultaneously for 2 seconds will toggle between the slew+focus mode and a special focus-only mode with "Focus presets" using the buttons. Otherwise, holding the "C" button while in slew+focus mode selects the focuser. Holding in the "Z" button selects faster speeds while slewing.
