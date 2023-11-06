@@ -10,10 +10,10 @@ D4 and GND on the ESP board (SW and GND on the HBG3 board, if a pin is linked be
 
 ## OLED display additional
 
-[[Hbg3 dew heater control|Dew heater control]] screen if the hardware is detected.
+[[Dew heater control]] screen if the hardware is detected.
 
-   * Smart Dew Heater Control functionality, using an 
-   * Optional SHT30 ambient sensor for temperature and humidity
-   * Thermistor inputs from (eg.) the Celestron Dew Ring accessories.
+   * Smart Dew Heater Control functionality
+   * Optional SHT3x ambient sensor for temperature and humidity
+   * Thermistor inputs (like from the Celestron Dew Ring accessories)
 
 The Dew Heater functionality provides a faithful emulation of the Celestron 2X DewHeater Controller, enabling monitoring and control from Celestron Hand-Controllers and also from CPWI software on a computer.
