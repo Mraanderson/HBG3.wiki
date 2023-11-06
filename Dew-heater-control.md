@@ -1,5 +1,7 @@
 ## Dew heater control
 
+[CloudyNights breadboard guide](https://www.cloudynights.com/topic/848895-homebrew-celestron-compatible-dew-heater-control/page-5#entry12899787)
+
 The HBG3 provides two channels of Smart Dew Heater Control functionality, using an optional SHT30 ambient sensor for temperature and humidity and thermistor inputs from (eg.) the Celestron Dew Ring accessories. The current dew point and thermistors are continuously monitored and the dew heater outputs are adjusted to maintain just the right amount of heat to prevent fogging up.
 
 A small bit of extra hardware and separate 12V supply is necessary for actually driving the high current 12V output to the Dew Heaters.
