@@ -9,4 +9,7 @@ Works in either WiFi mode as long as the mobile device is either connected to th
 
 Default IP in Direct connection is 1.2.3.4 
 
-When using APM a network scan may be required if an OLED is not installed
+![JuiceSSH telnet settings for direct connection ](https://pasteboard.co/54aAF8BhEuqV.png)
+https://pasteboard.co/54aAF8BhEuqV.png
+
+When using Access Point Mode (connected to home network) a network scan may be required to locate the IP, if an OLED is not installed. I recommend Fing or Network Analyser.
