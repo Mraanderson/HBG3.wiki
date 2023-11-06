@@ -1,3 +1,20 @@
+## Android Telnet to update
+Ensure you have v8.1 or higher. The easiest way to update is the using Over The Air update from a Telnet session. I prefer JuiceSSH and with the paid for version acn save settings.
+
+* Connect to HBG3 and run **ota_update**
+
+## OLED display switcher button to update
+If you have an OLED and display switch button installed that can be used too and is probably even easier.
+
+* Press button to get to update screen then long press to check for updates.
+
+## Arduino IDE to update
+If you have to full package you will only need the update file dumped in the sketches folder and renamed, in its own folder. 
+
+* Upload to overwrite
+
+***
+
 Dumped from [Here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-28#entry12939791)
 
 HBG3 running v8.1 or higher. Less than this will need to update to v8.1/v8.2 the old way before being able to use the new mechanism.
@@ -27,4 +44,3 @@ and the binary flasher for MS-Windows is here:  https://rtr.ca/hbg3/flashing
 Please update now!
 
 EDIT:  Once one has firmware version v8.1/v8.2 (or newer) installed, there will be no need to ever again download the source and build/upload with the Arduino IDE.  Finally, a simple way to distribute firmware binaries with no installer software needed!
-
