@@ -80,16 +80,18 @@ There are two LEDs on the HBG3
   * GPS
     * There is provision for an optional $20 GPS receiver module (eg. Beitian BE-180), which adds fully compatible multi-system GPS functionality at a fraction of the cost of the Celestron "SkySync" unit, with a much more modern chipset and better reception. Use of a GPS eliminates tedious and error-prone data entry for Time, Date, and Location prior to aligning the mount each session when used with a Celestron hand-controller or CPWI software
   * [[Wii Nunchuck|Wii Nunchuck port]]
-    * Slew and focus mode
-      * hold Z for faster slew
+    * Slew and Focus mode
+      * Hold Z for access to faster slew speeds
       * Hold C for focuser control
-    * Focuser only mode achieved by holding both buttons in S&F mode
-  * OLED display
+      * Hold Z+C for 2 seconds to enter focuser only mode
+    * [[Focuser only mode|Celestron-Focus-Motor-in-standalone-mode]] 
+      * Z and C buttons become focuser preset buttons
+  * OLED display and button
     * There are dedicated mounting holes for direct attachment of a small I2C OLED display. This will show various screens of status information and an associated [[momentary contact button|Momentary switch for OLED page switching]]. This same button is also used to adjust the Dew Heater control settings. A 0.96" white OLED is recommended, with red filter material fastened over the display
-      * enables toggling through the sequence of screens
-      * changing some settings, updating firmware
-      * even turning off the display.  
-  * [[Smart 2X DewHeater controller|Dew heater control]]
+      * Enables toggling through the sequence of screens
+      * Changing some settings, updating firmware
+      * Even turning off the display.  
+  * [[Smart 2X Dew Heater controller|Dew heater control]]
   * [[HBG3 Relay Mode]] - Wifi Relay for Nexstar+ or StarSense handset
   * [[HBG3 Mount Reversed]] for switching sides
   * [[Celestron Focus Motor in standalone mode]]
@@ -99,8 +101,7 @@ There are two LEDs on the HBG3
   * Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
   * A, B, C, D ? (Ask Mark)
   * CFM **NOT SUPPORTED**
-    * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
-GPIO holes to be defined
+    * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported. Bricking of the Hand controller or mount may occur.
 
 ## Telnet and Serial console
  
@@ -108,10 +109,10 @@ Used for updating the internal firmware and also for monitoring/debugging the be
 
 [[Further information|HBG3 by telnet]]
 
-## Using it
+## Using The HBG3
 
-  * Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through
-    * If only a 4 wire RJ12 wire cable is available power the module from external USB power
+Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through. Always connect to the Aux ports of the mount before powering on. Hotplug is not recommended.
+    * If only a 4 wire RJ12 wire cable is available power the module from external USB power (mains or battery pack/phone power bank)
 
 **Applications confirmed and method**
 
