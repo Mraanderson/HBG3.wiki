@@ -33,7 +33,7 @@ You should now be able to connect the HomeBrew USB to the PC and see it be assig
 
 ## Firmware updates
   * Bin file - [Windows direct flash](https://rtr.ca/hbg3/flashing/)
-  * [[hbg3.txt - Arduino sketch file]]
+  * [[hbg3.ino.txt - Arduino IDE sketch file]]
   * [[HBG3 OTA Update]]
 
 ## Test the flash
