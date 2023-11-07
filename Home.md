@@ -98,46 +98,40 @@ There are two LEDs on the HBG3
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
 GPIO holes to be defined
   * 2x I2C channel for heaters
-  * Tx, Rx, Busy, 5v, Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
+  * Tx, Rx, Busy, 5v, (Relay or [[additional RJ12 port]]? Confirmation required)
+  * Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
   * A, B, C, D ? (Ask Mark)
 
 ## Telnet and Serial console
-
-  * Telnet connect by IP from either type of WiFi connection to TCP port 3000 on the HBG3
-  * Serial console by USB connection. Arduino IDE (top, Right)
  
 Used for updating the internal firmware and also for monitoring/debugging the behaviour of the mount and accessories with a serial terminal program (115200bps).
 
-Commands include:
-  * Begin with the **help** command! (both) 
-  * **get all** command to view settings
-  * **ota_update** to update firmware when using a direct WiFi connection (both)
-  * **set** to change them individually
-  * **load defaults** (followed by "save") reverts everything to "factory defaults"
-  * **save** command makes any changes permanent
-  * [[Setting the WiFi SSID for Direct connect|Wireless access point mode using the Red switch]]
-  * 'G' to toggle display of GPS NMEA sentences
-  * 'n' to show detailed Nunchuck information
-  * 'v' verbose tracing of AUX bus and other activity
-
-Other commands that come and go as needed. 
+[[Further information|HBG3 by telnet]]
 
 ## Using it
 
-  * Connect HBG3 to Aux port (or controller port) with a reversed RJ12 cable - not straight through
-    * If only a 4 wire RJ12 wire is available power the module from USB
-  * Applications confirmed and method
-    * CWPI
-      * MUSB enabled (turns WiFi and Bluetooth off)
-      * Connect to Mount
-      * Power on and connect USB cable to PC
-      * Open CPWI and choose connection > USB
-    * Celestron StarSense App
-    * SkyPortal
-    * Sky Safari
-    * Stellarium+ Star map (contacted app dev)
-     * WiFi (either) IP to port 3000
-  * USB in MUSB mode for CPWI
+  * Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through
+    * If only a 4 wire RJ12 wire cable is available power the module from external USB power
+
+**Applications confirmed and method**
+
+ * CWPI
+   * MUSB enabled (turns WiFi and Bluetooth off) before power up (although this may be a hot swap option now?)
+   * Connect to Mount
+   * Power on mount
+   * Connect USB cable to PC
+   * Open CPWI and choose connection > USB   
+ * Celestron SkyPortal App
+    * Connect to mount
+    * Power on mount
+    * Join WiFi network of the HBG3 (Direct appears easiest)
+    * Select settings in the app and match the connection type
+    * Click connect
+    * Guide to align is to follow
+  * Celestron StarSense app
+  * Sky Safari
+  * Stellarium+ Star map (contacted app dev)
+
   * Bluetooth USB connection for CWPI
   * Connect Android to the HBG3 by Bluetooth - requirement for an additional app to manage port
 
