@@ -28,11 +28,11 @@ MS-Windows users will need to install the Universal CP210x Serial Port drivers (
 You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
   * [[Install Arduino on Raspberry Pi - WIP]]
   * [[Windows flash file directly]]
+
 [Version History](https://rtr.ca/hbg3/history.html)
 
 ## Firmware updates
-  * [Version history](https://rtr.ca/hbg3/history.html)
-  * Bin file - Windows direct flash
+  * Bin file - [Windows direct flash](https://rtr.ca/hbg3/flashing/)
   * [[hbg3.txt - Arduino sketch file]]
   * [[HBG3 OTA Update]]
 
@@ -94,13 +94,13 @@ There are two LEDs on the HBG3
   * [[HBG3 Mount Reversed]] for switching sides
   * [[Celestron Focus Motor in standalone mode]]
   * [[Starsense Align Autoguide]]
-  * CFM **NOT SUPPORTED**
-    * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
-GPIO holes to be defined
-  * 2x I2C channel for heaters
+  * 2x I2C channel for [[heaters|dew heater control]]
   * Tx, Rx, Busy, 5v, (Relay or [[additional RJ12 port]]? Confirmation required)
   * Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
   * A, B, C, D ? (Ask Mark)
+  * CFM **NOT SUPPORTED**
+    * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported
+GPIO holes to be defined
 
 ## Telnet and Serial console
  
@@ -133,6 +133,6 @@ Used for updating the internal firmware and also for monitoring/debugging the be
   * Stellarium+ Star map (contacted app dev)
 
   * Bluetooth USB connection for CWPI
-  * Connect Android to the HBG3 by Bluetooth - requirement for an additional app to manage port
+  * Connect Android to the HBG3 by Bluetooth - [requirement for an additional app to manage port](https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/?p=11125062)
 
 [[HBG3 Questions and answers from Cloudy nights forum]]
