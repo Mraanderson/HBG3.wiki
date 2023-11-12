@@ -1,6 +1,9 @@
 # HBG3 created by Mark Lord
 https://rtr.ca/hbg3/ 
-wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site
+wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site.
+
+Based on the revision f HBG3 board. [[Previous HBG PCB revisions]]
+
 ## Hardware list
   * ESP32 Dev board - [AliExpress](https://m.aliexpress.com/item/1005001648850998.html) £5ish
   * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/item/4000252589302.html) 10 for £3ish
@@ -99,7 +102,7 @@ There are two LEDs on the HBG3
   * 2x I2C channel for [[heaters|dew heater control]]
   * Tx, Rx, Busy, 5v, (Relay or [[additional RJ12 port]]? Confirmation required)
   * Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
-  * A, B, C, D - Stepper motor
+  * A, B, C, D - [Stepper](https://www.cloudynights.com/index.php?app=core&module=search&do=search&fromMainBar=1) motor
   * CFM **NOT SUPPORTED**
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported. Bricking of the Hand controller or mount may occur.
 
@@ -112,7 +115,7 @@ Used for updating the internal firmware and also for monitoring/debugging the be
 ## Using The HBG3
 
 Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through. Always connect to the Aux ports of the mount before powering on. Hotplug is not recommended.
-    * If only a 4 wire RJ12 wire cable is available power the module from external USB power (mains or battery pack/phone power bank)
+    * If only a 4 wire RJ11 6P4C cable is available power the module from external USB power (mains or battery pack/phone power bank)
 
 **Applications confirmed and method**
 
@@ -128,7 +131,7 @@ Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a rev
     * Join WiFi network of the HBG3 (Direct appears easiest)
     * Select settings in the app and match the connection type
     * Click connect
-    * Guide to align is to follow
+    * Guide for alignment is to follow
   * Celestron StarSense app
   * Sky Safari
   * Stellarium+ Star map (contacted app dev)
