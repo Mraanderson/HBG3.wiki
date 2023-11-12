@@ -8,6 +8,8 @@ D4 and GND on the ESP board (SW and GND on the HBG3 board, if a pin is linked be
   - QR code page
   - Blanking page
 
+![Switch fitted](https://www.cloudynights.com/uploads/monthly_05_2023/post-346100-0-49382400-1683990505.jpg) [CloudyNights post](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/?view=findpost&p=12690192)
+
 ## OLED display additional
 
 [[Dew heater control]] screen if the hardware is detected.
