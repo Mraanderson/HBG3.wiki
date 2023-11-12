@@ -99,7 +99,7 @@ There are two LEDs on the HBG3
   * 2x I2C channel for [[heaters|dew heater control]]
   * Tx, Rx, Busy, 5v, (Relay or [[additional RJ12 port]]? Confirmation required)
   * Gnd and RAW -[[Celestron Focus Motor in standalone mode]] or [[Additional RJ12 port]]
-  * A, B, C, D ? (Ask Mark)
+  * A, B, C, D - Stepper motor
   * CFM **NOT SUPPORTED**
     * Use of Celestron Firmware Manager (CFM) is not tested and not supported via the HBG3 (too risky!). The unit actively tries to prevent such use. MCUpdate and HCUpdate are also NOT supported. Bricking of the Hand controller or mount may occur.
 
