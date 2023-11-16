@@ -2,7 +2,7 @@
 https://rtr.ca/hbg3/ 
 wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site.
 
-Based on the revision f HBG3 board. [[Previous HBG PCB revisions]]
+Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]]
 
 ## Hardware list
 
