@@ -1,4 +1,6 @@
-Current (and maybe final revision [CloudyNights ](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-35#entry13061261)) f.
+October 2023 (and maybe final revision [CloudyNights ](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-35#entry13061261)) g.
+
+September 2023 revision f. Image to follow.
 
 Revision e - 3rd Aug 2023.
 [CloudyNights reveal post](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-22#entry12852527)
