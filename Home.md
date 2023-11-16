@@ -5,20 +5,27 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
 Based on the revision f HBG3 board. [[Previous HBG PCB revisions]]
 
 ## Hardware list
-  * ESP32 Dev board - [AliExpress](https://m.aliexpress.com/item/1005001648850998.html) £5ish
-  * 90 degree RJ12 - [AliExpress](https://www.aliexpress.com/item/4000252589302.html) 10 for £3ish
-  * 5v Buck [AliExpress](https://www.aliexpress.com/item/33017156248.html) £3ish
-  * 2 position switch - [AliExpress](https://m.aliexpress.com/item/1005003938407295.html) 20 for £2ish
-  * Nunchuck port - [AliExpress](https://www.aliexpress.com/item/1005003282079264.html) £5ish
-  * OLED Display - [AliExpress](https://www.aliexpress.com/item/1005006014702348.html1) £3ish
-  * Decent USB micro cable
-  * GPIO pins - [AliExpress](https://www.aliexpress.com/item/4000909983791.html) £2ish
-  * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
-  * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
-  * GPS module (Beitian BE-180) optional as some phone apps can provide location info  - [AliExpress](https://m.aliexpress.com/item/1005004405692761.html) £10ish
+* ESP32 Dev board
+* 90 degree RJ12
+* 5v Buck
+* 2 position switch
+* Nunchuck port
+* OLED Display
+* Decent USB micro cable
+* GPIO pins
+* [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
+* [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
-AliExpress prices vary, even during the order or when adding Tax/postage. You just have to pay what it costs - it is cheap enough!!
+* GPS module (Beitian BE-180) optional as some phone apps can provide location info
+
+[AliExpress wishlist here](https://www.aliexpress.com/p/wishlist/shareReflux.html?platform=app&groupId=b7637d839c4da76296129e2d72fc49180344ab70a9cd3bc70f42a905dad766b7) prices vary, even during the order or when adding Tax/postage.
+
+Ensure to select the correct item as there is sometimes a choice:
+* 90° RJ12 6P6 (HBG3 board has no shielded post holes currently)
+* 5v buck (not the 3v or 4v)
+* OLED display White (Red film can be added later). Pins are sometimes provided attached or loose!
+* GPS BE-180
 
 https://rtr.ca/hbg3/parts.html
 ## Software for initial ESP32 flash
