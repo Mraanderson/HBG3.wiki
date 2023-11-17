@@ -9,3 +9,5 @@ Needs the .txt file extension removing and putting in a folder.
 Example using Raspberry Pi:
 * Download source code from Mark's link on CloudyNights forum
 * Create a new Sketchbook folder named appropriately (hbg3_v8.xx)
+* Copy in the txt file and rename to hbg3_v8.xx.ino
+* Load in Arduino IDE and upload
