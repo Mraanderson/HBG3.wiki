@@ -126,7 +126,7 @@ Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a rev
 
 **Applications confirmed and method**
 
- * CWPI
+ * CPWI
    * MUSB enabled (turns WiFi and Bluetooth off) before power up (although this may be a hot swap option now?)
    * Connect to Mount
    * Power on mount
@@ -143,7 +143,10 @@ Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a rev
   * Sky Safari
   * Stellarium+ Star map (contacted app dev)
 
-  * Bluetooth USB connection for CWPI
+  * Bluetooth USB connection for CPWI
   * Connect Android to the HBG3 by Bluetooth - [requirement for an additional app to manage port](https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/?p=11125062)
 
 [[HBG3 Questions and answers from Cloudy nights forum]]
+
+## Variations
+* [Mount-USB for AUX port](https://www.cloudynights.com/topic/812944-homebrew-mount-usb-connection-for-aux-port/page-2#entry11747255) for CPWI
