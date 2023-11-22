@@ -6,7 +6,7 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 
 ## Hardware list
 
-* ESP32 Dev board
+* [[ESP32 Dev board]]
 * 90 degree RJ12
 * 5v Buck
 * 2 position switch
