@@ -10,6 +10,8 @@ The HBG3 with Nunchuck can also be directly connected to a Celestron Focus Motor
 
 * Pressing and holding both Nunchuck buttons simultaneously for 2 seconds will toggle between the slew+focus mode and a special focus-only mode with "Focus presets" using the buttons
 * Holding the "C" button while in slew+focus mode selects the focuser.
-* Holding in the "Z" button selects faster speeds while slewing.
+* Holding in the "Z" button selects faster speeds while slewing
+* Up/Down for coarse focus
+* Left/Right for fine very focus
 
 A stepper motor can be wired to the HBG3 through a motor driver module. It will then act the same as a Celestron-branded Focus Motor with full control from the hand-controller, CPWI, and SkyPortal/SkySafari apps. This is described more in [this post on CloudyNights](https://www.cloudynights.com/topic/645522-celestron-electronic-focus-motor-for-sct-and-edgehd/page-37#entry12890985)
