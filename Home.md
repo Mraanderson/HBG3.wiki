@@ -14,7 +14,7 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 * OLED Display
 * Decent USB micro cable
 * GPIO pins
-* [[HBG3 RJ12 cable|RJ12 6P6C cable]] - reversed, not straight through
+* [[HBG3 RJ12 cable|RJ12 6P6C cable]] - Flat with ends reversed
 * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
 
 * GPS module (Beitian BE-180) optional as some phone apps can provide location info
