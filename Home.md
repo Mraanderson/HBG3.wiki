@@ -8,11 +8,11 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 
 * [[ESP32 Dev board]]
 * 90 degree RJ12
-* 5v Buck
-* 2 position switch
+* 5v Buck power manager
+* 2x 2 position switch (or rocker, dip or flip)
 * Nunchuck port
-* OLED Display
-* Decent USB micro cable
+* OLED Display (optional but extremely useful)
+* Decent USB micro cable (or USB-C if your ESP32 is that way inclined)
 * GPIO pins
 * [[HBG3 RJ12 cable|RJ12 6P6C cable]] - Flat with ends reversed
 * [[HBG3 OLED switch|Momentary switch for OLED page switching]]
@@ -21,7 +21,7 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 
 [AliExpress wishlist here](https://www.aliexpress.com/p/wishlist/shareReflux.html?platform=app&groupId=b7637d839c4da76296129e2d72fc49180344ab70a9cd3bc70f42a905dad766b7) prices vary, even during the order or when adding Tax/postage.
 
-Ensure to select the correct item as there is sometimes a choice:
+Ensure to select the correct items as there is sometimes a choice:
 * 90° RJ12 6P6 (HBG3 board has no shielded post holes currently)
 * 5v buck (not the 3v or 4v)
 * OLED display White (Red film can be added later). Pins are sometimes provided attached or loose!
@@ -29,11 +29,11 @@ Ensure to select the correct item as there is sometimes a choice:
 
 https://rtr.ca/hbg3/parts.html
 ## Software for initial ESP32 flash
-  * Download prebuilt Arduino zip (recommended)
+  * Download pre-built Arduino zip (recommended)
     * [HBG3_Arduino_Linux64.tgz - Linux 64](http://feral.rtr.ca/HBG3_Arduino_Linux64.tgz)
     * [HBG3_Arduino.zip - Windows](http://feral.rtr.ca/HBG3_Arduino.zip)
 
-MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [From here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads), or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents, then right-click on the extracted silabser.inf file, and click INSTALL.
+MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [From here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents then right-click on the extracted silabser.inf file and click INSTALL.
 
 You should now be able to connect the HomeBrew USB to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
   * [[Install Arduino on Raspberry Pi - WIP]]
@@ -44,7 +44,7 @@ You should now be able to connect the HomeBrew USB to the PC and see it be assig
 ## Firmware updates
   * Bin file - [Windows direct flash](https://rtr.ca/hbg3/flashing/)
   * [[hbg3.ino.txt - Arduino IDE sketch file]]
-  * [[HBG3 OTA Update]]
+  * [[HBG3 OTA Update]] is the easiest but required an internet connection
 
 ## Test the flash
 Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev board is not faulty. With the board on its own and the HBG3 file flashed it will give an indication of success by broadcasting a direct WiFi SSID and Bluetooth connection. 
