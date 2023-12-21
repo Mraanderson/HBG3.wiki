@@ -1,5 +1,5 @@
 # HBG3 created by Mark Lord
-https://rtr.ca/hbg3/ 
+https://rtr.ca/hbg3/ & https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay
 wiki by me using information gathered from Mark's site and the CloudyNights forum posts - this is not the official site.
 
 Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]]
