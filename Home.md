@@ -4,7 +4,7 @@ wiki by me using information gathered from Mark's site and the CloudyNights foru
 
 Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]]
 
-## [[Hardware list]]
+## [[Hardware]] list
 
 ## Software for initial ESP32 flash
   * Download pre-built Arduino zip (recommended)
