@@ -1,7 +1,10 @@
 November 2023 rev h
+
+![Rev H](https://rtr.ca/hbg3/gen3h_pcb.jpg)
 https://rtr.ca/hbg3/gen3h_pcb.jpg
 
 October 2023 [CloudyNights ](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-35#entry13061261) g.
+
 ![1000012549](https://github.com/Mraanderson/HBG3/assets/25564127/30c948b9-f2ea-4e1b-a625-a01de8c4a0f7)
 
 September 2023 revision f. Image to follow.
