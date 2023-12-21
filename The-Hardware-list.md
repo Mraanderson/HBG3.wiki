@@ -1,3 +1,5 @@
+![Basic build](https://rtr.ca/hbg3/img20230601151459.jpg)
+
 * [ESP32 Dev board](https://github.com/Mraanderson/HBG3/wiki/ESP32-Dev-board)
 * 90 degree RJ12
 * 5v Buck power manager
