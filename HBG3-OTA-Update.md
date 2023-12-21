@@ -6,7 +6,9 @@ Ensure you have v8.1 or higher. The easiest way to update is the using Over The 
 ## OLED display switcher button to update
 If you have an OLED and display switch button installed that can be used too and is probably even easier.
 
-* Press button to get to update screen then long press to check for updates.
+* Set the HBG3 into a WiFi mode with Internet
+* Press button to get to update screen
+* Long press to check for and install an update if available
 
 ## Arduino IDE to update
 If you have to full package you will only need the update file dumped in the sketches folder and renamed, in its own folder. 
