@@ -21,6 +21,6 @@ Ensure to select the correct items as there is sometimes a choice:
 * OLED display White (Red film can be added later). Pins are sometimes provided attached or loose!
 * GPS BE-180
 
-A Blue and Red marker for the Swithes helps to identify them within the instructions.
+A Blue and Red marker for the Switches helps to identify them within the instructions.
 
 https://rtr.ca/hbg3/parts.html
