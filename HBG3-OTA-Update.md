@@ -22,6 +22,11 @@ If you have to full package you will only need the update file dumped in the ske
 
 * Upload to overwrite
 
+## Serial connection
+Using Arduino IDE console or https://serial.huhn.me/ from a browser when the HBG3 is connected by WiFi to an Internet connected network.
+
+Send ota_update
+
 ***
 
 Dumped from [Here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/page-28#entry12939791)
