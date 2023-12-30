@@ -1,14 +1,21 @@
-## Android Telnet to update
-Ensure you have v8.1 or higher. The easiest way to update is the using Over The Air update from a Telnet session. I prefer JuiceSSH and with the paid for version acn save settings.
+## OTA Update
 
-* Connect to HBG3 and run **ota_update**
-
-## OLED display switcher button to update
-If you have an OLED and display switch button installed that can be used too and is probably even easier.
+Connect the HBG3 to a WiFi network with an internet connection and use the OLED button to toggle to the Update screen.
 
 * Set the HBG3 into a WiFi mode with Internet
 * Press button to get to update screen
 * Long press to check for and install an update if available
+
+If a button is not available/installed, toggling the OLED is not possible (if an OLED is even installed) so use a Telnet session.
+
+## Android Telnet to update
+Ensure you have v8.1 or higher. The easiest way to update is the using Over The Air update from a Telnet session. I prefer JuiceSSH and with the paid for version to save settings.
+
+* Power on the HBG3 with WiFi in Client (not direct) mode - Switch up, an Internet connection is required
+* Ensure your Telnet device is on the same network
+* Scan the network to get the IP address of the HBG3 using Fing app or Network Analyzer app
+* Connect to HBG3 using the IP, Telnet and port 3000
+* Run **ota_update**
 
 ## Arduino IDE to update
 If you have to full package you will only need the update file dumped in the sketches folder and renamed, in its own folder. 
