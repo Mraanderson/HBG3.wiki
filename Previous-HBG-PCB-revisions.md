@@ -1,6 +1,6 @@
 December 2023 rev 'i'
 
-![Rev I ](https://pasteboard.co/xSY3zJ7oZ8G1.jpg)
+![Rev I (Jan 2024 dew heater diagram, CloudyNights thread)](https://www.cloudynights.com/uploads/monthly_01_2024/post-346100-0-42671800-1704569331.jpg)
 
 November 2023 rev 'h'
 
