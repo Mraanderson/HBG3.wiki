@@ -41,7 +41,7 @@ Connect to the [[HBG3 by Telnet]] and issue the command. An update will be displ
 
 ----
 
-Testing
+## Testing
 
 If a flashable binary for the HBG3 is available for testing, assuming one is already running v8.35 or newer, this is easy to try out from the Serial/Debug interface:
 
