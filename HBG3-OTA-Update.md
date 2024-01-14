@@ -41,20 +41,14 @@ Connect to the [[HBG3 by Telnet]] and issue the command. An update will be displ
 
 ----
 
-WIP
+Testing
 
-With that out of the way, one then just issues the new "ota_update" command from the serial/debug monitor.  Or, if equipped with OLED and button, press the button a few times until the new OTA Firmware Update screen appears, and then follow the directions given there.  It will pull down whatever the latest firmware version is, and install it.  Should Something Bad™ happen in the process, the HBG3 will continue to run with whatever firmware it had from before the update attempt.
+If a flashable binary for the HBG3 is available for testing, assuming one is already running v8.35 or newer, this is easy to try out from the Serial/Debug interface:
 
-This release REQUIRES a settings change in the Arduino IDE:
+    ota_update /hbg3/testing.bin
 
-    Tools --> Partition Scheme:  "Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS)"
+Or for the All-In-One (AIO):
 
-So.. a bit of a nuisance getting v8.1/v8.2 installed perhaps, but going forward things should be much, much simpler.
+    ota_update /hbg3/aio-testing.bin
 
-The full .ZIP and .TGZ Arduino packages are here:  https://feral.rtr.ca/
-
-and the binary flasher for MS-Windows is here:  https://rtr.ca/hbg3/flashing 
-
-Please update now!
-
-EDIT:  Once one has firmware version v8.1/v8.2 (or newer) installed, there will be no need to ever again download the source and build/upload with the Arduino IDE.  Finally, a simple way to distribute firmware binaries with no installer software needed!
+That's it.. no variable to set, and next time one uses ota_update (with no args, or from the OLED+button) it will restore the latest released version.
