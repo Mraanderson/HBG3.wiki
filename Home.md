@@ -68,7 +68,7 @@ There are two LEDs on the HBG3
 ## Additional features
   * GPS
     * There is provision for an optional $20 GPS receiver module (eg. Beitian BE-180), which adds fully compatible multi-system GPS functionality at a fraction of the cost of the Celestron "SkySync" unit, with a much more modern chipset and better reception. Use of a GPS eliminates tedious and error-prone data entry for Time, Date, and Location prior to aligning the mount each session when used with a Celestron hand-controller or CPWI software
-  * FakeGPS
+  * [[FakeGPS]]
     * User defined coordinates can be entered
   * [[Wii Nunchuck|Wii Nunchuck port]]
     * Slew and Focus mode
