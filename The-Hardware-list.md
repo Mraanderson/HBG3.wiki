@@ -1,6 +1,6 @@
 ![Basic build](https://gcdnb.pbrd.co/images/vARjje5gZylH.jpg?o=1)
 
-* [ESP32 Dev board](https://github.com/Mraanderson/HBG3/wiki/ESP32-Dev-board)
+* [ESP32 Dev board] (https://github.com/Mraanderson/HBG3/wiki/ESP32-Dev-board) or ESP32-S3 (being refined)
 * 90 degree RJ12
 * 5v Buck power manager
 * 2x 2 position switch (or rocker, dip or flip)
