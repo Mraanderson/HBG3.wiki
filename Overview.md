@@ -157,9 +157,11 @@ https://mraanderson.github.io/HBG3/
 4. Choose the firmware version you want to install  
 5. Click **Flash**  
 6. Wait for the progress bar to complete  
-7. Your HBG3 will reboot automatically
+7. Your HBG3 (ESP32) will broadcast a setup access point
+8. Connect and provide it with an Internet connection
+9. An automatic update of the latest official firmware will commence 
 
-If the flash fails early, simply retry — no harm done.
+If the flash fails early, simply restart and retry — no harm done.
 
 ---
 
@@ -169,7 +171,7 @@ Once the device reboots:
 
 - WiFi mode will follow the **red switch** position  
 - Bluetooth and USB Serial will be active (unless in MUSB mode)  
-- If the firmware supports OTA, you can update future versions directly from the device menu
+- You can update future versions directly from the device menu
 
 ---
 
@@ -194,18 +196,6 @@ This installer is designed to be:
 - **Beginner‑friendly** — ideal for users who don’t want to install toolchains
 
 Advanced users can still build firmware manually using the instructions on the https://rtr.ca/hbg3/ site.
-
-
----
-
-## 📸 Example: Standalone Focus Motor Controller
-
-The HBG3 can operate as a standalone focus motor controller with:
-- 12V feed‑through power  
-- Red Nunchuck interface  
-
-(See original page for image and wiring details.)  
-
 
 ---
 
