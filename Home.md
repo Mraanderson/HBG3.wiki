@@ -7,23 +7,11 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 ## [[The Hardware list]]
 
 ## Software for initial ESP32 flash
-  * Download pre-built Arduino zip (recommended)
-    * [HBG3_Arduino_Linux64.tgz - Linux 64](http://feral.rtr.ca/HBG3_Arduino_Linux64.tgz)
-    * [HBG3_Arduino.zip - Windows](http://feral.rtr.ca/HBG3_Arduino.zip)
+Web flasher to prepare your ESP32 for the full firmware by OTA update - https://mraanderson.github.io/HBG3/
 
-MS-Windows users will need to install the Universal CP210x Serial Port drivers (either [From here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) or using the copy included in the provided Arduino .ZIP archive above). Extract the driver ZIP contents then right-click on the extracted silabser.inf file and click INSTALL.
-
-You should now be able to connect the HomeBrew USB Gadget (HBG3) to the PC and see it be assigned a COM port. Linux users (of course!) will already have the driver (built into the kernel)
-  * [[Install Arduino IDE on Raspberry Pi - WIP]]
-  * [[Windows flash file directly]]
-  * [Setup Arduino IDE v2 from scratch on Windows (Linux and Mac also on this site)](https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/)
-
-[Version History](https://rtr.ca/hbg3/history.html)
 
 ## Firmware updates
-  * Bin file - [Windows direct flash](https://rtr.ca/hbg3/flashing/)
-  * [[hbg3.ino.txt - Arduino IDE sketch file]]
-  * [[HBG3 OTA Update]] is the easiest but required an internet connection
+[[HBG3 OTA Update]] is the easiest but required an internet connection
 
 ## Test the flash
 Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev board is not faulty. With the board on its own and the HBG3 file flashed it will give an indication of success by broadcasting a direct WiFi SSID and Bluetooth connection. 
