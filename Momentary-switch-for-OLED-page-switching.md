@@ -1,9 +1,9 @@
-## Display toggle switch
+# Display toggle switch
 
-# BOOT button
+## BOOT button
 The ESP32 **BOOT** button is now also mapped to perform this task 
 
-# Momentary switch
+## Momentary switch
 D4 and GND on the ESP board (SW and GND on the HBG3 board, if a pin is linked between D4 and SW) toggles display when using a momentary switch.
 
   - WiFi information (Default, no press required to get this at boot)
