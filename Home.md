@@ -9,9 +9,8 @@ Based on the revision October 2023 'g' HBG3 board. [[Previous HBG PCB revisions]
 ## Software for initial ESP32 flash
 Web flasher to prepare your ESP32 for the full firmware by OTA update - https://mraanderson.github.io/HBG3/
 
-
 ## Firmware updates
-[[HBG3 OTA Update]] is the easiest but required an internet connection
+[[HBG3 OTA Update]] this is the recommended and safest method
 
 ## Test the flash
 Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev board is not faulty. With the board on its own and the HBG3 file flashed it will give an indication of success by broadcasting a direct WiFi SSID and Bluetooth connection. 
@@ -29,7 +28,7 @@ Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev boa
   * [[Red Switch|Wireless access point mode using the Red switch]] = WiFi manager
       * Up for 'Access Point mode' that is actually **Client Mode** to connect to a network
       * Down for 'Direct WiFi mode' where it broadcasts its own SSID, as an **Access Point**
-   * [[OLED screen cycle button|Momentary switch for OLED page switching]]
+   * [[OLED screen cycle button|Momentary switch for OLED page switching]] (also ESP32 BOOT button)
        * WiFi information (Default, no press required to get this at boot)
        * GPS information
        * OTA Update - press to update (resets OLED to WiFi info after checking)
@@ -37,9 +36,9 @@ Before soldering into a fixed unit it is recommended to ensure the ESP32 Dev boa
        * Blanking page
 
 **ESP32 Dev buttons**
-   * EN (Reset)
-   * BOOT
-BOOT and RESET/EN buttons to put the board in flashing mode or reset (restart) the board. Some boards don’t have the BOOT button. Usually, these boards go into flashing mode automatically.
+   * EN - Reset
+   * BOOT - Menu navigation on the OLED
+   * BOOT and RESET/EN buttons together - to put the board in flashing mode or soft reset (restart) the board. Some boards don’t have the BOOT button. Usually, these boards go into flashing mode automatically.
 
 **HBG3 LEDs**
 There are two LEDs on the HBG3
@@ -49,7 +48,8 @@ There are two LEDs on the HBG3
   * [[WiFi on home network|Wireless access point mode using the Red switch]] or phone hotspot
     * 802.11n 2.4GHz WiFi, compatible with any software that understands "Celestron WiFi" as a connection method, including CPWI, SkyPortal, and SkySafari+ or SkySafari-Pro. Functionality is a superset of that provided by Celestron's own third-generation SkyPortal/SkyQLink WiFi adapters, and a mechanical switch is used to select between what Celestron calls "Direct Connect" (server), and "Access Point" (client) modes of operation
   * [[Bluetooth|HBG3 Bluetooth]]
-    * Bluetooth Classic, which connects with SkyPortal/SkySafari on an Android device, through the assistance of a 3rd-party Android app to bridge the connection from Bluetooth to TCP/IP. This then appears to the apps as "Celestron WiFi" in "Access Point" mode. [Click here](https://www.cloudynights.com/topic/854327-homebrew-gen3-pcb-wifibtgpsmusbrelay/?view=findpost&p=12429076) for detailed information on using Android Bluetooth. Bluetooth tends to be more reliable than WiFi, because of lower bandwidth and better tolerance of device power-saving mechanisms. CPWI can connect also to Bluetooth as a "Serial" or "USB" connection. [More Bluetooth info here](https://www.cloudynights.com/topic/771272-using-skyportal-or-skysafari-over-homebrew-bluetooth-aux-connection/page-2#entry11125062)
+    * Bluetooth Classic - Selectable if required via serial configuration menu
+    * BLE (default) - used with the Android **Homebrew BT Bridge** and converting to Skyportal/SkySafari
   * Direct USB
     * Direct wired USB, aka. "Mount-USB" (or "MUSB"), giving CPWI and other software a solid connection to the mount without the interference issues that can arise with 2.4GHz wireless connections. A mechanical switch is used to select this mode of operation prior to power-on of the HBG3. The computer's operating system must have device drivers installed for the Silicon Labs CP210x USB-Serial adapters
  
@@ -86,11 +86,11 @@ There are two LEDs on the HBG3
  
 Used for updating the internal firmware and also for monitoring/debugging the behaviour of the mount and accessories with a serial terminal program (115200bps).
 
-[[Further information|HBG3 by telnet]]
+[[HBG3 by telnet]]
 
 ## Using The HBG3
 
-Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through. Always connect to the Aux ports of the mount before powering on. Hotplug is not recommended.
+Connect HBG3 to an Aux port (or controller port) of a Celestron mount with a reversed RJ12 cable - not straight through. Always connect to the Aux ports of the mount **before** powering on. Hotplug is not recommended.
     * If only a 4 wire RJ11 6P4C cable is available power the module from external USB power (mains or battery pack/phone power bank)
 
 **Applications confirmed and method**
